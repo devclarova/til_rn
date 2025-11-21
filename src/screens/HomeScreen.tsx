@@ -1,12 +1,20 @@
-import React, { useState } from 'react';
-import { Button, StyleSheet, Text, TextInput, View } from 'react-native';
+import React from 'react';
+import { Button, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-const HomeScreen = () => {
+const HomeScreen = ({ navigation }: { navigation: any }) => {
   return (
     <SafeAreaView style={style.container}>
       <View>
         <Text>Home Screen</Text>
+        <Button
+          title={'About 이동'}
+          onPress={() => navigation.navigate('About')}
+        />
+        <Button
+          title={'WebView 이동'}
+          onPress={() => navigation.navigate('WebView')}
+        />
       </View>
     </SafeAreaView>
   );
@@ -16,7 +24,7 @@ const HomeScreen = () => {
 const style = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: 'yellowgreen',
+    backgroundColor: 'skyblue',
   },
 });
 

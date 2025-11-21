@@ -16,7 +16,7 @@ const AboutHomeScreen = () => {
 const style = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: 'orange',
+    backgroundColor: 'hotpink',
   },
 });
 
